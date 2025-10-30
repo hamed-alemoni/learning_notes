@@ -1,0 +1,7 @@
+pydantic v1 vs v2
+model_dump() and model_dump_json()
+In default pydantic does not revalidate data.
+ValidationError
+Pydantic tries to convert passed argument to typed data and if it convertable does this without any error. 
+
+Field (default_factory(we can pass keyword like list or lambda or use partial from function library), pattern, ge, gt, le, lt, min_length, max_length, ...) and Annotated
